@@ -14,4 +14,4 @@ pub mod prelude {
 
 use steel::*;
 
-declare_id!("GTga5Trizr642X6GD3bP3Une3juEH7VE6Kc4qftXCY7J");
+declare_id!("31K7ZF3htsPqok5Wg5G16xiAAQZcb2gA6DcPnkYwBpnv");
